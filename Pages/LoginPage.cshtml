@@ -1,0 +1,116 @@
+@page
+@model LoginPageModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+    @* <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/RazorPagesMovie.styles.css" asp-append-version="true" /> *@
+</head>
+<style>
+body,html {
+    margin: 0;
+    padding: 0;
+}
+
+.fontheader {
+    font-family: 'League Spartan', sans-serif;
+}
+.super-container {
+    display: flex;
+    flex-direction: row;
+}
+.login-container{
+    display:flex;
+    width:50%;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+}
+.image-container {
+    display: flex;
+    justify-content: center;
+    width:50%;
+    height:100vh;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    align-self: center;
+    width:80%;
+}
+.button {
+    width:55%;
+    padding-top:10px;
+    padding-bottom:10px;
+    border-radius: 10px;
+}
+input[type="password"], input[type="text"] {
+    padding-top: 5px;
+    padding-bottom: 5px;
+    mmargin-top:20px;
+    margin-bottom:20px;
+}
+</style>
+<body>
+<div class="super-container">
+    <div class="image-container">
+        <div>
+            <h3 class="fontheader">Welcome to <h1 class="fontheader">Student Portal</h1></h3>
+        </div>
+    </div>
+    <div class="login-container">
+            <form method="post">
+                <label>Username</label>
+                <input placeholder="Username" type="text"/>
+                <label>Password</label>
+                <input placeholder="Password" type="password" />
+                <div style="display: flex; justify-content: space-between;">
+                <label><input type="checkbox" />Remember Me</label>
+                <a href="#">Forgot Password?</a>
+                </div>
+                <button type="submit" class="button" style="align-self:center;margin-top:10%">Log in</button>
+                <p style="align-self:center;">Don't have an account yet? <a href="#">Register Here</a></p>
+            </form>
+    </div>
+</div>
+    @* REFERENCE ONLY
+    <div class="container">
+        <main role="main" class="pb-3">
+            <h1>@ViewData["Title"]</h1>
+            <form method="post">
+                <div class="form-group">
+                    <label asp-for="Input.Email"></label>
+                    <input asp-for="Input.Email" class="form-control" />
+                    <span asp-validation-for="Input.Email" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <label asp-for="Input.Password"></label>
+                    <input asp-for="Input.Password" class="form-control" />
+                    <span asp-validation-for="Input.Password" class="text-danger"></span>
+                </div>
+                <div class="form-group">
+                    <div class="form-check">
+                        <input asp-for="Input.RememberMe" class="form-check-input" />
+                        <label asp-for="Input.RememberMe" class="form-check-label"></label>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Log in</button>
+            </form>
+        </main> 
+    </div>
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    <partial name="_ValidationScriptsPartial" /> *@
+</body>
+</html>
